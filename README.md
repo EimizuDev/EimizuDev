@@ -12,4 +12,4 @@
 
 ## 🌐 Socials & Contacts
 
-<a href="https://mastodon.social/@Eimizudev"><img alt="Static Badge" src="https://img.shields.io/badge/Mastodon-%232c4349?style=for-the-badge&logo=mastodon&logoColor=%2300bdf2"></a> <a href="mailto:eimizudev@gmail.com"><img alt="Static Badge" src="https://img.shields.io/badge/Email-%232c4349?style=for-the-badge&logo=gmail&logoColor=%2300bdf2"></a>
+<a href="https://bsky.app/profile/eimizudev.bsky.social"><img alt="Static Badge" src="https://img.shields.io/badge/Bluesky-%232c4349?style=for-the-badge&logo=bluesky&logoColor=%2300bdf2"></a> <a href="mailto:eimizudev@gmail.com"><img alt="Static Badge" src="https://img.shields.io/badge/Email-%232c4349?style=for-the-badge&logo=gmail&logoColor=%2300bdf2"></a>
