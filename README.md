@@ -1,15 +1,17 @@
 ## 👋 Hi, I'm EimizuDev
 
-**Programming enthusiast · Aspiring computer scientist · Voxel engine dev**
+**Aspiring electronics engineer · Voxel engine dev · Loves programming**
+
+I enjoy building systems from the ground up — currently focused on a custom voxel game engine in C++ and Vulkan, alongside hands-on electronics and embedded projects.
 
 ## ⚙️ Tech & Tools
 
-- Technologies: C++, C#, Javascript, HTML, CSS, Slang (HLSL).
-- Libs / APIs: Vulkan, Premake.
-- Embedded Systems: Arduino, ESP8266.
-- Game Engines: Unreal Engine, Unity.
-- Version Control: GitHub Desktop
+- **Languages & Shaders:** C++, HLSL, Slang
+- **Graphics & Build:** Vulkan, SPIR-V, Premake
+- **Embedded & Hardware:** Arduino, ESP8266
+- **Version Control:** Git (GitHub Desktop)
+- **Prior Experience:** Unreal Engine, Unity, C#, JavaScript, HTML, CSS
 
 ## 🌐 Socials & Contacts
 
-<a href="https://bsky.app/profile/eimizudev.bsky.social"><img alt="Static Badge" src="https://img.shields.io/badge/Bluesky-%232c4349?style=for-the-badge&logo=bluesky&logoColor=%2300bdf2"></a> <a href="mailto:eimizudev@gmail.com"><img alt="Static Badge" src="https://img.shields.io/badge/Email-%232c4349?style=for-the-badge&logo=gmail&logoColor=%2300bdf2"></a>
+<a href="https://bsky.app/profile/eimizudev.bsky.social"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-%232c4349?style=for-the-badge&logo=bluesky&logoColor=%2300bdf2"></a> <a href="mailto:eimizudev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-%232c4349?style=for-the-badge&logo=gmail&logoColor=%2300bdf2"></a>
