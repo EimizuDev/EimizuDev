@@ -14,4 +14,5 @@ I enjoy building systems from the ground up — currently focused on a custom vo
 
 ## 🌐 Socials & Contacts
 
-<a href="https://bsky.app/profile/eimizudev.bsky.social"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-%232c4349?style=for-the-badge&logo=bluesky&logoColor=%2300bdf2"></a> <a href="mailto:eimizudev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-%232c4349?style=for-the-badge&logo=gmail&logoColor=%2300bdf2"></a>
+<a href="https://eimizudev.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-%232c4349?style=for-the-badge"></a> <a href="mailto:eimizudev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-%232c4349?style=for-the-badge&logo=gmail&logoColor=%2300bdf2"></a> <a href="https://bsky.app/profile/eimizudev.bsky.social"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-%232c4349?style=for-the-badge&logo=bluesky&logoColor=%2300bdf2"></a>
+
